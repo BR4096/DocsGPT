@@ -204,3 +204,7 @@ tests/e2e/test-results/
 tests/e2e/.e2e-last-run.json
 application/core/models/foundry_test_internal.yaml
 bench/
+
+# Env files tracked under frontend/ (repo-wide sweep 2026-07-27)
+.env.development
+.env.production
